@@ -1059,4 +1059,4 @@ Documentation:
 ## Acknowledgements
 - **Author** - Angeline Dhanarani, Oracle Database Security PM
 - **Contributors** - Pedro Lopes, Vasishtha Kumar
-- **Last Updated By/Date** - Angeline Dhanarani, Vasishtha Kumar, Database Security PM - Nov 2026
+- **Last Updated By/Date** - Angeline Dhanarani, Vasishtha Kumar, Database Security PM - Dec 2026
