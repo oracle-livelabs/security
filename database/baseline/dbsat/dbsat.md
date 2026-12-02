@@ -9,7 +9,7 @@ Through hands-on exercises, you will learn how to use DBSAT to assess database s
 
 *Estimated lab time:* 60 minutes
 
-*Version tested in this lab:* Oracle DBSAT 4.3 and Oracle AI Database 26ai.
+*Version tested in this lab:* Oracle DBSAT 26.1 and Oracle AI Database 26ai.
 
 ### Video Preview
 Watch a preview of "*LiveLabs - Oracle Database Security Assessment Tool (DBSAT)*" [](youtube:3XxA1qhNDpQ)
@@ -70,16 +70,14 @@ This lab assumes you have:
 4. Create a directory to install DBSAT.
 
     ````
-    <copy>mkdir dbsat40</copy>
+    <copy>mkdir dbsat26</copy>
     ````
 
 5. Unzip the DBSAT zip file.
 
     ````
-    <copy>unzip /u01/app/sources/dbsat.zip -d dbsat40</copy>
+    <copy>unzip /u01/app/sources/dbsat.zip -d dbsat26</copy>
     ````
-
-    ![DBSAT](./images/dbsat-001.png "Unzip the DBSAT zip file")
 
     **Note**:
     - For this lab, the DBSAT zip file has already been downloaded to the DBSec-Lab VM in the folder **/u01/app/sources.**
@@ -90,7 +88,7 @@ This lab assumes you have:
 1. Go to the dbsat directory just created.
 
     ````
-    <copy>cd dbsat40</copy>
+    <copy>cd dbsat26</copy>
     ````
 
 2. Start by reviewing all DBSAT command-line parameters.
@@ -233,14 +231,14 @@ Each finding includes:
 
 - **Remarks:** Further explains the risk and suggests remediation steps.
 
-- **References:** If the executed check is an **Oracle Recommended Practice (ORP)**, relates to Oracle Database 19c STIG V1R1, CIS Oracle Database Benchmark 19c v1.2.0, or relates to a GDPR article or recital, it will be mentioned here.
+- **References:** If the executed check is an **Oracle Recommended Practice (ORP)**, relates to Oracle Database 19c STIG V1R5, CIS Oracle Database 26ai Benchmark (v1.0.0), or relates to a GDPR article or recital, it will be mentioned here.
 
-- **Documentation:** For Oracle Database version 19c or 23ai, DBSAT provides documentation links related to each finding's remarks and parameters.
+- **Documentation:** For Oracle Database version 19c or 26ai, DBSAT provides documentation links related to each finding's remarks and parameters.
 
     >**What is an Oracle Recommended Practice?**<br>
-    Oracle Database Security Assessment Tool (DBSAT) has long captured decades of Oracle’s security expertise, identifying configuration issues that could pose unnecessary risk. Historically, DBSAT annotated its findings with references to security frameworks such as DISA STIGs, Center for Internet Security (CIS) benchmarks, and EU GDPR. However, these checks did not previously indicate whether a check reflected an Oracle-specific recommended practice. With the release of DBSAT 3.1, this has changed: findings that correspond to Oracle recommended practices are now clearly marked.<br><br>
+    Oracle Database Security Assessment Tool (DBSAT) has long captured decades of Oracle’s security expertise, identifying configuration issues that could pose unnecessary risk. Historically, DBSAT annotated its findings with references to security frameworks such as DISA STIGs, Center for Internet Security (CIS) benchmarks, and EU GDPR. However, these checks did not previously indicate whether a check reflected an Oracle-specific recommended practice. Now, the findings that correspond to Oracle recommended practices are now clearly marked.<br><br>
     **What makes a check an Oracle Recommended Practice (ORP)?**<br>
-    **Unique or recent features:** Some checks are labeled as Oracle best practices because they address new or unique Oracle Database features not yet reflected in external security frameworks. For example, the Gradual Password Rollover capability, introduced in Oracle Database 19c (2021), is recommended by Oracle but is not yet integrated into standards like STIG or CIS.<br>
+    **Unique or recent features:** Some checks are labeled as Oracle best practices because they address new or unique Oracle Database features not yet reflected in external security frameworks. <br>
     **Deeper product knowledge:** Oracle’s intimate knowledge of its own product surfaces potential risks that outside frameworks may not yet capture. An illustration of this is the handling of legacy password verifiers—they may remain for compatibility, but Oracle’s internal perspective recognizes the associated security implications.<br>
     **Comprehensive tagging:** Certain security findings span multiple frameworks. When this is the case, DBSAT maps findings to every relevant category. For instance, both CIS and STIG recommend avoiding default passwords for database user accounts. Now, these findings are also explicitly mapped as Oracle Best Practices (OBP). <br><br>
     **Why Aren't All ORPs in other frameworks?**<br>
@@ -400,7 +398,7 @@ In this exercise, you will learn how to use the DBSAT Discoverer. The DBSAT Disc
 1. Navigate to the `conf` directory.
 
     ````
-    <copy>cd $DBSEC_LABS/dbsat/dbsat40/Discover/conf</copy>
+    <copy>cd $DBSEC_LABS/dbsat/dbsat26/Discover/conf</copy>
     ````
 
 2. Copy the provided `sample_dbsat.config`, make the copy writable and open it for editing
@@ -583,7 +581,7 @@ Take a few minutes to scroll through the HTML report. Use the navigation arrows 
 
 > **Note:** If you want to continue exploring DBSAT and deepen your skills, you can proceed to the advanced labs for more in-depth scenarios and features. What’s ahead? You’ll learn about advanced Discoverer capabilities such as discovery parameters, pattern files, sensitive types, categories, and DBSAT sample utilities.
 
-## Task 8: Advanced Discoverer - Getting into dbsat.config Discovery parameters
+## Task 10: Advanced Discoverer - Getting into dbsat.config Discovery parameters
 In this exercise, you will learn how **dbsat.config** parameters determine the behavior of DBSAT Discoverer:
 
 - Use the `EXCLUDE_LIST_FILE` parameter to exclude specific columns from the report.
@@ -757,7 +755,7 @@ In this exercise, you will learn how **dbsat.config** parameters determine the b
 
     ![DBSAT](./images/dbsat-037.png "DBSAT report")
 
-## Task 9: Advanced Discoverer - Prepare sample data
+## Task 11: Advanced Discoverer - Prepare sample data
 
 1. Let's start by adding some sample data for the next exercise. You’ll create the `FINACME` schema and insert sample **Company Financial Information**.
 
@@ -851,7 +849,7 @@ In this exercise, you will learn how **dbsat.config** parameters determine the b
 
 8. You are all set now!
 
-## Task 10: Advanced Discoverer - Exploring Pattern files, Sensitive Types, and Categories
+## Task 12: Advanced Discoverer - Exploring Pattern files, Sensitive Types, and Categories
 
 DBSAT uses pattern files and the defined regular expressions within them to identify sensitive data.
 
@@ -1044,6 +1042,8 @@ DBSAT uses pattern files and the defined regular expressions within them to iden
 
      ![DBSAT](./images/dbsat-053.png "Sensitive Column Details section")
 
+
+
 ## End of Lab
 
 Congratulations on completing the DBSAT lab! You’ve gained valuable hands-on experience with Oracle Database Security Assessment Tool—from assessing security risks and interpreting report findings, to working with advanced parameters and sensitive data discovery. Your efforts help strengthen your database security and compliance posture. 
@@ -1053,10 +1053,10 @@ Thank you for your participation, and keep building on these skills to further e
 
 ## Want to Learn More?
 Documentation:
-- [Oracle DBSAT 4.0 documentation](https://docs.oracle.com/en/database/oracle/security-assessment-tool/)
+- [Oracle DBSAT 26.1 documentation](https://docs.oracle.com/en/database/oracle/security-assessment-tool/)
 
 
 ## Acknowledgements
-- **Author** - Pedro Lopes, Oracle Database Security PM
-- **Contributors** - Pedro Lopes
-- **Last Updated By/Date** - Pedro Lopes, Database Security PM - July 2025
+- **Author** - Angeline Dhanarani, Oracle Database Security PM
+- **Contributors** - Pedro Lopes, Vasishtha Kumar
+- **Last Updated By/Date** - Angeline Dhanarani, Vasishtha Kumar, Database Security PM - Dec 2026
