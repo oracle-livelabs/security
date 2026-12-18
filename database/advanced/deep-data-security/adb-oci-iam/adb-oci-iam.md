@@ -165,7 +165,7 @@ Create a Cloud Shell working directory and download the lab archive:
 <copy>
 mkdir -vp "$HOME/dbsec-labs/deep-data-security"
 cd "$HOME/dbsec-labs/deep-data-security"
-wget -O adb-oci-iam.zip https://objectstorage.us-ashburn-1.oraclecloud.com/p/I8jdPFHveSlA1k1VemPIEHJuXIQtX8mq8BKi9rJbiCJ8YcxcY1pSwlSchZomVDPq/n/oradbclouducm/b/dbsec_public/o/adb-oci-iam.zip
+wget -O adb-oci-iam.zip https://c4u02.objectstorage.us-ashburn-1.oci.customer-oci.com/p/9DEArLjsgbKXuJgQtSG95E8hMXRFtxgHR8jiHbqz4HgyVYXVnSo0SC_s-zq5CJA3/n/c4u02/b/hosted-files/o/adb-oci-iam.zip
 </copy>
 ```
 
