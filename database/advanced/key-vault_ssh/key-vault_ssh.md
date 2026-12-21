@@ -1046,5 +1046,5 @@ Video:
 
 ## Acknowledgements
 - **Author** - Hakim Loumi, Database Security PM
-- **Contributors** - Shubham Goyal, Rahil Mir
+- **Contributors** - Peter Wahl, Rahil Mir, Shubham Goyal
 - **Last Updated By/Date** - Shubham Goyal - December 2026
