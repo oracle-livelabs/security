@@ -5,7 +5,7 @@ This workshop introduces the advanced features and functionality of Oracle Key V
 
 *Estimated Lab Time:* 35 minutes
 
-*Version tested in this lab:* Oracle OKV 21.14 and Oracle Linux 8.
+*Version tested in this lab:* Oracle OKV 21 and Oracle Linux 8.
 
 ### Video Preview
 Watch a preview of "*LiveLabs - Oracle Key Vault*" [](youtube:4VR1bbDpUIA)
@@ -1046,5 +1046,5 @@ Video:
 
 ## Acknowledgements
 - **Author** - Hakim Loumi, Database Security PM
-- **Contributors** - Peter Wahl, Rahil Mir
-- **Last Updated By/Date** - Ethan Shmargad, Database Security PM - April 2026
+- **Contributors** - Peter Wahl, Rahil Mir, Shubham Goyal
+- **Last Updated By/Date** - Shubham Goyal - December 2026
